@@ -8,15 +8,26 @@
 
 /* Begin PBXFileReference section */
 		FC2CACD32FA86177008B04EF /* PetPulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PetPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC2CACE82FA86219008B04EF /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		FC2CACE92FA86223008B04EF /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		FC2CACEA2FA8622E008B04EF /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		FC2CACEB2FA862D7008B04EF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FC2CACEC2FA86337008B04EF /* PetCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetCardView.swift; sourceTree = "<group>"; };
+		FC2CACED2FA86349008B04EF /* PetDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailView.swift; sourceTree = "<group>"; };
+		FC2CACEE2FA8635E008B04EF /* HealthTrackerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthTrackerView.swift; sourceTree = "<group>"; };
+		FC2CACEF2FA86374008B04EF /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		FC2CACF02FA86460008B04EF /* MapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewModel.swift; sourceTree = "<group>"; };
+		FC2CACF12FA86485008B04EF /* PetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetViewModel.swift; sourceTree = "<group>"; };
+		FC2CACF22FA8649B008B04EF /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		FC2CACF32FA864BE008B04EF /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		FC2CACF42FA864E7008B04EF /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		FC2CACF52FA8652B008B04EF /* PetPulseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetPulseApp.swift; sourceTree = "<group>"; };
+		FC2CACF62FA86581008B04EF /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		FC2CACF82FA865EB008B04EF /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FC2CACFA2FA86928008B04EF /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FC2CACFC2FA8692E008B04EF /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		FC2CACFD2FA8692E008B04EF /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		FC2CACD52FA86177008B04EF /* PetPulse */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PetPulse;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		FC2CACD02FA86177008B04EF /* Frameworks */ = {
@@ -32,7 +43,12 @@
 		FC2CACCA2FA86177008B04EF = {
 			isa = PBXGroup;
 			children = (
-				FC2CACD52FA86177008B04EF /* PetPulse */,
+				FC2CACF52FA8652B008B04EF /* PetPulseApp.swift */,
+				FC2CACE72FA86201008B04EF /* Localization */,
+				FC2CACE62FA861F8008B04EF /* Views */,
+				FC2CACE52FA861EB008B04EF /* ViewModels */,
+				FC2CACE42FA861E0008B04EF /* Managers */,
+				FC2CACE32FA861D7008B04EF /* Models */,
 				FC2CACD42FA86177008B04EF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +59,57 @@
 				FC2CACD32FA86177008B04EF /* PetPulse.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FC2CACE32FA861D7008B04EF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FC2CACF82FA865EB008B04EF /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FC2CACE42FA861E0008B04EF /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				FC2CACF42FA864E7008B04EF /* ThemeManager.swift */,
+				FC2CACF32FA864BE008B04EF /* NetworkManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		FC2CACE52FA861EB008B04EF /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FC2CACF22FA8649B008B04EF /* AuthViewModel.swift */,
+				FC2CACF12FA86485008B04EF /* PetViewModel.swift */,
+				FC2CACF02FA86460008B04EF /* MapViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		FC2CACE62FA861F8008B04EF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FC2CACF62FA86581008B04EF /* ImagePicker.swift */,
+				FC2CACEF2FA86374008B04EF /* ProfileView.swift */,
+				FC2CACEE2FA8635E008B04EF /* HealthTrackerView.swift */,
+				FC2CACED2FA86349008B04EF /* PetDetailView.swift */,
+				FC2CACEC2FA86337008B04EF /* PetCardView.swift */,
+				FC2CACEB2FA862D7008B04EF /* ContentView.swift */,
+				FC2CACEA2FA8622E008B04EF /* MapView.swift */,
+				FC2CACE92FA86223008B04EF /* HomeView.swift */,
+				FC2CACE82FA86219008B04EF /* AuthView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FC2CACE72FA86201008B04EF /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				FC2CACFB2FA86928008B04EF /* Localizable.strings */,
+			);
+			path = Localization;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +126,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				FC2CACD52FA86177008B04EF /* PetPulse */,
 			);
 			name = PetPulse;
 			packageProductDependencies = (
@@ -91,6 +155,8 @@
 			knownRegions = (
 				en,
 				Base,
+				"pt-BR",
+				es,
 			);
 			mainGroup = FC2CACCA2FA86177008B04EF;
 			minimizedProjectReferenceProxies = 1;
@@ -123,6 +189,19 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FC2CACFB2FA86928008B04EF /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FC2CACFA2FA86928008B04EF /* en */,
+				FC2CACFC2FA8692E008B04EF /* pt-BR */,
+				FC2CACFD2FA8692E008B04EF /* es */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		FC2CACDC2FA86177008B04EF /* Debug */ = {
